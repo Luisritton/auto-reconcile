@@ -2,9 +2,11 @@
 
 [English](#english) · [Português](#português) · [Live demo](https://auto-reconcile-luisritton.streamlit.app/)
 
+[![tests](https://github.com/Luisritton/auto-reconcile/actions/workflows/tests.yml/badge.svg)](https://github.com/Luisritton/auto-reconcile/actions/workflows/tests.yml)
+
 ![Dashboard screenshot](docs/screenshot.png)
 
-**Live demo:** https://auto-reconcile-luisritton.streamlit.app/ (on the free hosting plan, the app may take a few seconds to wake up on the first visit.)
+**Live demo:** https://auto-reconcile-luisritton.streamlit.app/ (free hosting: if you see "This app has gone to sleep", click the blue button and wait about 30 seconds.)
 
 ---
 
@@ -96,7 +98,7 @@ On Windows, use `python scripts\evaluate_matching.py` in the same way.
 
 ## Project context
 
-Portfolio project, built in phases: matching rules and tests, reports (CSV and Excel), a Streamlit dashboard, and an evaluation on synthetic data. The code was written with AI assistance (vibecoding); the author reviewed, tested and explained each phase as a learning exercise. It has not been used with real financial records.
+Portfolio project, built in phases: matching rules and tests, reports (CSV and Excel), a Streamlit dashboard, and an evaluation on synthetic data. The code was written with AI assistance: the author defined the rules, then reviewed, tested and explained each phase as a learning exercise. It has not been used with real financial records.
 
 ## Development tools
 
@@ -196,7 +198,7 @@ No Windows, use `python scripts\evaluate_matching.py` do mesmo jeito.
 
 ## Contexto do projeto
 
-Projeto de portfólio, feito por fases: regras de casamento e testes, relatórios (CSV e Excel), um painel em Streamlit e uma avaliação com dados sintéticos. O código foi escrito com apoio de IA (vibecoding); o autor revisou, testou e explicou cada fase, como exercício de aprendizado. Ainda não foi usado com registros financeiros reais.
+Projeto de portfólio, feito por fases: regras de casamento e testes, relatórios (CSV e Excel), um painel em Streamlit e uma avaliação com dados sintéticos. O código foi escrito com apoio de IA: o autor definiu as regras e depois revisou, testou e explicou cada fase, como exercício de aprendizado. Ainda não foi usado com registros financeiros reais.
 
 ## Ferramentas de desenvolvimento
 
